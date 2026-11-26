@@ -427,6 +427,7 @@ PWA_HEAD = '''
         capture_pageleave: true,
       });
     </script>
+    <script async src="https://crox.io/conversion.js"></script>
 '''
 
 
